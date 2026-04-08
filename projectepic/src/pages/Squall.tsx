@@ -16,7 +16,7 @@ export default function Squall() {
       </div>
       <h1 className="name">Squall Leonhart</h1>
 
-      <button className="b1" onClick={() => navigate('/')}>
+      <button className="b1" onClick={() => navigate('/squall')}>
         look for Rinoa
       </button>
 

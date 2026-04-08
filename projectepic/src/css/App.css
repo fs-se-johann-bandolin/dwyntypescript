@@ -2,7 +2,7 @@
   max-width: 1280px;
   margin: 0 auto;
   padding: 2rem;
-  text-align: center;
+  text-align: center;    
 }
 
 .logo {
@@ -12,9 +12,9 @@
   border-radius: 50%;
   object-fit: cover;
 
-  animation: logo-spin 20s linear infinite; /* always spinning */
+  animation: logo-spin 20s linear infinite;
 
-  transition: transform 0.4s ease, filter 0.4s ease; /* smooth */
+  transition: transform 0.4s ease, filter 0.4s ease;
 }
 
 .logo:hover {
@@ -57,6 +57,7 @@ a:nth-of-type(1):hover .logo {
   to {
     transform: rotate(360deg) scale(1.15) translateY(-8px);
   }
+
 }
 
 @media (prefers-reduced-motion: no-preference) {
